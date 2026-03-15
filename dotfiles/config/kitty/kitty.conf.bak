@@ -1,0 +1,84 @@
+# --- FUENTES ---
+font_family      SF Mono
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+
+# Tamaño de la fuente (11 o 12 suele verse genial)
+font_size        11.0
+
+# --- ESTÉTICA Y TRANSPARENCIA ---
+background_opacity 0.63
+dynamic_background_opacity yes
+background_blur 2
+window_padding_width 12
+
+# Muestra la barra pero de forma minimalista (si quieres quitarla del todo luego, pon 'yes')
+#hide_window_decorations no
+
+# --- COLORES: VIVID DARK (KDE Match) ---
+background            #0f0f14
+foreground            #f8f8f2
+cursor                #ff007f
+selection_background  #3b3b54
+selection_foreground  #ffffff
+
+# Negros y Grises (Fondos de terminal)
+color0  #1e1e2e
+color8  #5c5c7a
+
+# Rojos (Vibrantes)
+color1  #ff4d4d
+color9  #ff6666
+
+# Verdes (Neón)
+color2  #00e676
+color10 #33ff99
+
+# Amarillos (Eléctricos)
+color3  #ffea00
+color11 #ffff4d
+
+# Azules (Vívidos)
+color4  #00bfff
+color12 #4dcdff
+
+# Magentas/Rosas (Acentos Vivid)
+color5  #cc00ff
+color13 #d94dff
+
+# Cianes (Brillantes)
+color6  #00ffff
+color14 #4dffff
+
+# Blancos
+color7  #e0e0e0
+color15 #ffffff
+
+# --- COMPORTAMIENTO ---
+enable_audio_bell no
+confirm_os_window_close 0
+
+# --- ATAJOS DE TECLADO (PARA NO USAR EL RATÓN) ---
+# Copiar y pegar (¡Usando el estándar de terminal para no romper procesos!)
+map ctrl+shift+c copy_to_clipboard
+map ctrl+shift+v paste_from_clipboard
+
+# Gestión de pestañas (Tabs)
+map ctrl+t       new_tab
+map ctrl+w       close_tab
+map alt+right    next_tab
+map alt+left     prev_tab
+
+# Cambiar tamaño de fuente rápido
+map ctrl+equal   change_font_size all +2.0
+map ctrl+minus   change_font_size all -2.0
+
+#Activa la estela del cursor
+cursor_trail 3
+
+#Cuanto tarda en desaparecer(en segundos)
+cursor_trail_decay 0.1 0.4
+
+#Distancian mínima que debe recorrer el cursor para que aparezca la estela
+cursor_trail_start_threshold 2
