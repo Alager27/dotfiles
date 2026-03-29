@@ -1,0 +1,51 @@
+# --- Motor de Video de Nueva Generación (Optimizado para Intel 2012) ---
+vo=gpu-next
+# En Fedora Wayland, dejamos que el sistema elija la mejor API automáticamente
+# No fuerces opengl si quieres fluidez total
+hwdec=vaapi
+profile=gpu-hq
+
+# --- Escalado de Brillo (Luma) ---
+# Jinc es excelente, pero 'ewa_lanczossharp' es el estándar de oro para Apple
+# Si notas tirones en 1080p, cambia jinc por ewa_lanczossharp
+scale=jinc
+scale-antiring=0.7
+
+# --- Solución Definitiva para Croma (Azules y Letras) ---
+# Sustituimos Krig-Bilateral (pesado) por Mitchell, que es lo que usa IINA
+# Es ultra limpio y no consume casi nada de GPU
+cscale=mitchell
+cscale-antiring=0.8
+
+# --- Mejora de Imagen y Dithering ---
+# Mantenemos fruit pero quitamos sierra-lite para ganar estabilidad en los FPS
+dither-depth=auto
+dither=fruit
+
+# --- Sincronización (Aquí es donde IINA gana) ---
+# Cambiamos video-sync a display-resample para que el movimiento sea "mantequilla"
+video-sync=display-resample
+interpolation=yes
+tscale=oversample
+
+# --- Rendimiento de Disco y Red (Para tus descargas) ---
+cache=yes
+demuxer-max-bytes=500MiB
+vd-lavc-dr=yes
+
+# --- Estética y Comportamiento (Tu estilo personal) ---
+force-window=yes
+player-operation-mode=pseudo-gui
+input-ipc-server=/tmp/mpvsocket
+save-position-on-quit=yes
+
+# Sonido (Para no saturar tus altavoces/auriculares)
+volume=10
+volume-max=130
+
+# Interfaz (Mantenemos tu minimalismo)
+osc=no
+osd-bar=no
+border=no
+autofit=50%x50%
+geometry=50%:50%
